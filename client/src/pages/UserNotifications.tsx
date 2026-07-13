@@ -1026,9 +1026,8 @@ export default function UserNotifications() {
               <div className="rounded-xl border p-3 space-y-2">
                 <div className="text-sm font-medium">Canal da empresa</div>
                 <div className="text-xs text-muted-foreground">
-                  Logo e WhatsApp agora ficam integrados à inbox do usuário
-                  final.
-                </div>
+  Utilize o WhatsApp oficial da empresa para atendimento, suporte e informações.
+</div>
 
                 <div className="flex items-center gap-3">
                   {brandLogoUrl ? (
